@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akuvox SmartPlus Resident Guide | Zebra Lock &amp; Security</title>
+<meta name="description" content="Step-by-step guide for residents using the Akuvox SmartPlus app and door panel.">
+<style>:root{--ink:#1d2330;--muted:#5b6475;--bg:#f4f6f9;--card:#fff;--line:#e3e7ee;--accent:#ff5a1f;--accent2:#ffb020;--dark:#14171d;--blue:#1677ff}
+*{box-sizing:border-box}
+a,button,label,.shot{touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,90,31,.2)}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;font-size:16px}
+a{color:var(--blue)}
+.brand{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:10px 20px;background:var(--dark);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.logo{display:flex;align-items:center;gap:12px;flex:1;min-width:0}
+.zebra{width:40px;height:40px;border-radius:10px;flex:none;background:repeating-linear-gradient(135deg,#fff 0 6px,#111 6px 12px);border:2px solid var(--accent)}
+.co{font-weight:800;letter-spacing:.3px;font-size:15px;color:#fff}
+.ti{font-size:13px;color:#c8cdd6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.actions{display:flex;gap:8px}
+.actions .help,.actions .printbtn{font:inherit;font-size:14px;border-radius:999px;padding:8px 14px;text-decoration:none;cursor:pointer;border:1px solid #3a404c;background:#242933;color:#fff}
+.actions .help{background:var(--accent);border-color:var(--accent);font-weight:700}
+.menubtn{display:none;font-size:22px;background:none;border:0;color:#fff;cursor:pointer}
+.layout{display:grid;grid-template-columns:290px 1fr;min-height:calc(100vh - 60px)}
+.toc{position:sticky;top:60px;align-self:start;height:calc(100vh - 60px);overflow:auto;background:#fff;border-right:1px solid var(--line);padding:16px 10px}
+.toc ol{list-style:none;margin:8px 0;padding:0}
+.toc a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:14.5px}
+.toc a:hover{background:#f1f4f8}
+.toc a.active{background:#fff1ea;color:#b53b0c;font-weight:700;box-shadow:inset 3px 0 0 var(--accent)}
+.toc .ico{width:24px;text-align:center}
+.toc .lbl{flex:1}
+.toc .cnt{font-size:12px;color:var(--muted);background:#eef1f5;border-radius:999px;padding:1px 8px}
+.homelink{font-weight:700}
+.tocfoot{font-size:13px;color:var(--muted);padding:12px 10px;border-top:1px solid var(--line);margin-top:8px}
+main{padding:24px 28px 40px;max-width:1240px;width:100%}
+.js .task{display:none}
+.js .task.active{display:block;animation:fade .25s ease}
+.task{scroll-margin-top:76px}
+.nojs .task{margin-bottom:44px}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.taskhead{display:flex;gap:16px;align-items:flex-start;margin-bottom:16px}
+.taskico{font-size:30px;width:56px;height:56px;border-radius:14px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex:none}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:var(--accent);font-weight:800}
+h2{margin:2px 0 4px;font-size:26px;line-height:1.2}
+.intro{margin:4px 0 0;color:var(--muted);max-width:820px}
+.viewer{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 24px rgba(20,30,50,.06);overflow:hidden}
+.step{margin:0}
+.js .step{display:none}
+.js .step.active{display:block}
+.nojs .step+.step{border-top:6px solid var(--bg)}
+.shot{position:relative;overflow:hidden;cursor:zoom-in;background:#eef1f5;border-top:1px solid var(--line);outline:none}
+.shot img{display:block;width:100%;height:auto}
+@media screen and (min-width:821px){.shot{max-width:calc((100vh - 380px) * 1.7927);min-width:min(100%,640px);margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}}
+.hl{position:absolute;border:3px solid var(--accent);border-radius:8px;box-shadow:0 0 0 9999px rgba(15,20,30,.28);animation:pulse 1.6s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{0%,100%{border-color:var(--accent);outline:0 solid rgba(255,90,31,.45)}50%{border-color:var(--accent2);outline:8px solid rgba(255,90,31,0)}}
+.hl{outline-offset:0}
+.num{position:absolute;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.35);border:2px solid #fff}
+.num.top{top:-18px}.num.bottom{bottom:-18px}.num.left{left:-18px}.num.right{right:-18px}
+.zoomhint{position:absolute;right:10px;bottom:10px;background:rgba(20,23,29,.75);color:#fff;font-size:12px;padding:4px 10px;border-radius:999px;opacity:0;transition:opacity .2s}
+.shot:hover .zoomhint,.shot:focus .zoomhint{opacity:1}
+figcaption{padding:16px 20px;display:flex;gap:18px;align-items:center;min-height:132px}
+.captext{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0}
+.bubble{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-size:15px;align-items:center;justify-content:center;margin-right:10px;vertical-align:2px}
+.closeup{flex:none;width:280px;height:110px;border-radius:10px;border:2px solid var(--accent);background-color:#fff;background-repeat:no-repeat;position:relative;box-shadow:0 4px 14px rgba(255,90,31,.18)}
+.closeup{overflow:hidden}
+.cbox{position:absolute;border:2px solid var(--accent);border-radius:6px;pointer-events:none;animation:pulse 1.6s ease-in-out infinite}
+.closeup span{z-index:2;position:absolute;left:6px;top:5px;background:var(--accent);color:#fff;font-size:10px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:1px 7px;border-radius:999px}
+.stepno{font-size:12px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:1px}
+figcaption h3{margin:0;font-size:20px;line-height:1.25}
+figcaption p{margin:0;color:#333b4a;font-size:16px}
+.controls{display:flex;align-items:center;gap:12px;padding:12px 16px;border-top:1px solid var(--line);background:#fafbfd}
+.controls button.prev,.controls button.next{font:inherit;font-weight:700;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.controls button.next{background:var(--accent);border-color:var(--accent);color:#fff}
+.controls button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:6px;flex:1;justify-content:center;flex-wrap:wrap}
+.dot{width:30px;height:30px;border-radius:50%;border:2px solid #cfd5df;background:#fff;color:var(--muted);font-weight:700;font-size:13px;cursor:pointer;padding:0}
+.dot.done{border-color:#ffc6ad;color:#b53b0c}
+.dot.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.hero{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 28px;margin-bottom:18px}
+.hero h2{font-size:28px}
+.mark{background:#fff1ea;border:2px solid var(--accent);border-radius:6px;padding:0 6px}
+.how{padding-left:22px}
+.how li{margin:4px 0}
+.note{font-size:14px;color:var(--muted);background:#f6f8fb;border-radius:10px;padding:10px 14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.tile{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--ink);font-weight:600;transition:transform .15s,box-shadow .15s}
+.tile:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,30,50,.08);border-color:#ffc6ad}
+.tile .ico{font-size:24px}
+.helpgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card ul{margin:6px 0 0;padding-left:20px}
+.card li{margin:4px 0}
+.card.contact{border:2px solid var(--accent)}
+.card.contact a{font-weight:700;font-size:17px}
+.foot{margin-top:28px;font-size:13px;color:var(--muted);text-align:center}
+.printcover{display:none}
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(10,12,16,.88);display:flex;align-items:center;justify-content:center;padding:20px}
+.lightbox[hidden]{display:none}
+.lbinner{position:relative;max-width:min(1600px,96vw);width:100%;cursor:zoom-out}
+.lbinner img{width:100%;height:auto;display:block;border-radius:8px}
+.lbinner .hl{box-shadow:0 0 0 9999px rgba(0,0,0,.25)}
+.lbclose{position:fixed;top:14px;right:18px;font-size:22px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;cursor:pointer;z-index:51}
+@media screen and (max-width:1100px){.closeup{width:220px;height:96px}}
+@media screen and (max-width:820px){
+ .layout{grid-template-columns:1fr}
+ .menubtn{display:block}
+ .toc{position:fixed;left:0;top:60px;bottom:0;width:86vw;max-width:320px;z-index:30;transform:translateX(-105%);transition:transform .25s;box-shadow:4px 0 20px rgba(0,0,0,.2)}
+ body.navopen .toc{transform:none}
+ main{padding:16px 12px 30px}
+ .actions .printbtn{display:none}
+ .ti{display:none}
+ figcaption{flex-direction:column;align-items:stretch;gap:12px;min-height:0}
+ .closeup{width:100%;height:110px}
+ .actions .help{padding:8px 12px}
+ h2{font-size:22px}
+ .num{width:24px;height:24px;font-size:13px}.num.top{top:-14px}.num.bottom{bottom:-14px}.num.left{left:-14px}.num.right{right:-14px}
+ .hl{border-width:2px}
+ .controls{flex-wrap:wrap}.dots{order:-1;flex-basis:100%}
+ .controls button.prev,.controls button.next{flex:1}
+}
+@media print{
+ @page{size:Letter;margin:12mm}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{background:#fff;font-size:11pt}
+ .brand,.toc,.controls,.lightbox,.zoomhint,.home,.foot{display:none!important}
+ .layout{display:block}
+ main{padding:0;max-width:none}
+ .printcover{display:block;page-break-after:always;padding-top:40mm}
+ .printcover .co{font-weight:800;color:var(--accent);font-size:14pt;letter-spacing:.5px}
+ .printcover h1{font-size:28pt;margin:6px 0 10px}
+ .printtoc{font-size:13pt;line-height:1.8}
+ .task{display:block!important;page-break-before:always;animation:none}
+ .task.home{display:none!important}
+ .viewer{border:0;box-shadow:none;border-radius:0;overflow:visible}
+ .step{display:block!important;page-break-inside:avoid;break-inside:avoid;margin:0 0 7mm;border:1px solid #dde2ea;border-radius:8px;overflow:hidden}
+ .shot{border:0;border-top:1px solid #dde2ea;width:140mm;margin:0 auto 3mm;border:1px solid #dde2ea}
+ .step{padding-bottom:1mm}
+ figcaption{gap:10px}
+ .closeup{width:280px;height:110px}
+ .hl{animation:none;box-shadow:none;border:3px solid #ff5a1f}
+ figcaption{padding:8px 12px;min-height:0}
+ .cbox{animation:none}
+ .taskhead{margin-bottom:4mm}
+ .intro{font-size:10.5pt}
+ figcaption h3{font-size:13pt}
+ figcaption p{font-size:11pt}
+ .helpgrid{grid-template-columns:1fr 1fr;page-break-inside:avoid}
+ .card{break-inside:avoid}
+ a{color:#000;text-decoration:none}
+}
+
+/* ---- no-JS / in-app viewer fallback ---- */
+.nojs .controls,.nojs .closeup,.nojs .zoomhint,.nojs .menubtn,.nojs .jsonly,.nojs .printbtn,.nojs .lightbox{display:none!important}
+.js .nojsonly,.js .backtop{display:none!important}
+.nojs .shot{cursor:default}
+.backtop{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;text-decoration:none}
+.scrim{display:none}
+.bannerx{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.openbanner{display:flex;align-items:center;gap:10px;justify-content:center;background:#fff4d6;color:#5a4300;border-bottom:1px solid #f1d58a;font-size:14px;padding:8px 44px 8px 14px;position:relative;text-align:center;line-height:1.35}
+.bannerclose{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:50%;cursor:pointer;font-size:16px;color:#5a4300}
+.bannerclose:hover{background:rgba(0,0,0,.06)}
+.bannerx:checked+.openbanner{display:none}
+@media screen and (max-width:820px){
+ .nojs .toc{display:none}
+ .js body.navopen .scrim,.js .navopen .scrim{display:block;position:fixed;left:0;right:0;top:0;bottom:0;z-index:25;background:rgba(10,12,16,.35)}
+ .js .toc{visibility:hidden}
+ .js body.navopen .toc,.js .navopen .toc{visibility:visible}
+}
+@media print{.openbanner,.bannerx,.backtop,.scrim,.nojsonly{display:none!important}}
+
+.vdemo{margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 24px rgba(20,30,50,.06);overflow:hidden}
+.vdemo>summary{list-style:none;display:flex;align-items:center;gap:14px;padding:12px 16px;cursor:pointer;user-select:none}
+.vdemo>summary::-webkit-details-marker{display:none}
+.vdemo>summary:hover{background:#fff7f3}
+.vdemo .vplay{flex:none;width:42px;height:42px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(255,90,31,.35)}
+.vdemo .vplay:after{content:"";margin-left:4px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
+.vdemo[open] .vplay:after{margin-left:0;border-width:0;width:14px;height:14px;background:#fff;border-radius:2px}
+.vdemo .vtxt{flex:1;min-width:0;display:flex;flex-direction:column}
+.vdemo .vtxt b{font-size:16px}
+.vdemo .vtxt small{color:var(--muted);font-size:13.5px}
+.vdemo .vdur{flex:none;font-size:13px;font-weight:800;color:#b53b0c;background:#fff1ea;border-radius:999px;padding:3px 10px}
+.vdemo .vchev{flex:none;color:var(--muted);transition:transform .25s ease;font-size:14px}
+.vdemo[open] .vchev{transform:rotate(180deg)}
+.vdemo .vbody{padding:0 16px 16px;animation:vopen .3s ease}
+@keyframes vopen{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.vdemo video{display:block;width:100%;max-width:960px;margin:0 auto;aspect-ratio:16/9;height:auto;border-radius:12px;background:#14171d}
+@media (max-width:600px){.vdemo>summary{padding:10px 12px;gap:10px}.vdemo .vtxt small{display:none}.vdemo .vbody{padding:0 8px 10px}}
+@media print{.vdemo{display:none!important}}
+
+.zlogo{flex:none;height:40px;background:#fff;border-radius:10px;padding:4px 8px;display:flex;align-items:center;box-shadow:0 0 0 2px var(--accent)}
+.zlogo img{height:32px;width:auto;display:block}
+.search{margin:4px 4px 6px;position:relative}
+.search input{width:100%;font:inherit;font-size:14.5px;padding:9px 12px 9px 34px;border:1px solid var(--line);border-radius:10px;background:#f6f8fb}
+.search input:focus{outline:2px solid #ffc6ad;background:#fff}
+.search:before{content:"\1F50D";position:absolute;left:10px;top:8px;font-size:14px;opacity:.6}
+.toc li.nomatch,.tile.nomatch{display:none}
+.nohits{display:none;font-size:13.5px;color:var(--muted);padding:6px 10px}
+.toc.empty .nohits{display:block}
+.shot{max-width:min(340px,calc((100vh - 150px) * .462))!important;min-width:0!important;margin:14px auto!important;border:1px solid var(--line)!important;border-radius:26px;background:#fff}
+.shot img{border-radius:24px}
+.lbinner{max-width:min(460px,92vw)}
+.uv{display:inline-block;margin-top:6px;font-size:13px;color:#8a4b00;background:#fff4d6;border:1px solid #f1d58a;border-radius:8px;padding:3px 8px}
+.uv:before{content:"\26A0\FE0F  Not verified: "}
+.srcs{font-size:13px;color:var(--muted);margin:14px 4px 0}
+.srcs a{color:var(--muted)}
+.xlink{font-size:13.5px;color:var(--muted);margin-top:10px}
+@media screen and (min-width:821px){
+ .js .step.active{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+ .js .step.active figcaption{padding:28px 30px;align-self:center}
+ .js .step.active .shot{margin:16px 28px 16px 0!important;border-top:1px solid var(--line)!important}
+ figcaption h3{font-size:22px} figcaption p{font-size:17px}
+}
+@media screen and (max-width:820px){.shot{max-width:300px!important}}
+@media print{.shot{width:60mm!important;max-width:60mm!important}.uv{border:1px solid #c80}}
+</style></head>
+<body>
+<input type="checkbox" id="bannerx" class="bannerx" aria-hidden="true" tabindex="-1">
+<div class="openbanner" role="note"><span>For the best experience, open this page in <b>Safari</b> or <b>Chrome</b>.</span><label for="bannerx" class="bannerclose" aria-label="Dismiss">&#10005;</label></div>
+<header class="brand">
+ <button class="menubtn" aria-label="Open task list">☰</button>
+ <div class="logo"><span class="zlogo"><img src="img/logo.png" alt="Zebra Lock &amp; Security" width="387" height="110"></span><div><div class="co">Resident Guide</div><div class="ti">Akuvox SmartPlus app &amp; door panel</div></div></div>
+ <div class="actions"><button class="printbtn" onclick="window.print()">🖨 Print / PDF</button><a class="help" href="#help">✉ Get help</a></div>
+</header>
+<div class="layout">
+ <nav class="toc" aria-label="Tasks"><div class="search"><input id="q" type="search" placeholder="Search the guide (e.g. PIN, guest)" aria-label="Search the guide" autocomplete="off"></div><a class="homelink" href="#home" data-task="home">🏠 Start here</a><ol><li><a href="#activate" data-task="activate"><span class="ico">📧</span><span class="lbl">Activate your account &amp; first login</span><span class="cnt">7</span></a></li><li><a href="#answer-call" data-task="answer-call"><span class="ico">📞</span><span class="lbl">Answer a door call &amp; open the door</span><span class="cnt">5</span></a></li><li><a href="#open-door" data-task="open-door"><span class="ico">🔓</span><span class="lbl">Open the door from the app (no call needed)</span><span class="cnt">5</span></a></li><li><a href="#guest-keys" data-task="guest-keys"><span class="ico">🎟️</span><span class="lbl">Temporary key (QR code or PIN) for a guest</span><span class="cnt">10</span></a></li><li><a href="#door-credentials" data-task="door-credentials"><span class="ico">🔢</span><span class="lbl">Use a PIN, key fob or your face at the door</span><span class="cnt">7</span></a></li><li><a href="#apple-wallet" data-task="apple-wallet"><span class="ico">🍏</span><span class="lbl">Apple Wallet pass (iPhone &amp; Apple Watch)</span><span class="cnt">6</span></a></li><li><a href="#family" data-task="family"><span class="ico">👨‍👩‍👧</span><span class="lbl">Add family members</span><span class="cnt">5</span></a></li><li><a href="#history" data-task="history"><span class="ico">🔔</span><span class="lbl">Call history, door logs, notifications &amp; Do Not Disturb</span><span class="cnt">6</span></a></li><li><a href="#password-phone" data-task="password-phone"><span class="ico">🔑</span><span class="lbl">Forgot password or switching phones</span><span class="cnt">6</span></a></li><li><a href="#troubleshooting" data-task="troubleshooting"><span class="ico">🛠️</span><span class="lbl">Troubleshooting: the app doesn&#x27;t ring</span><span class="cnt">6</span></a></li><li><a href="#help" data-task="help"><span class="ico">💬</span><span class="lbl">Who to contact</span><span class="cnt">2</span></a></li></ol><div class="nohits">No matching tasks.</div>
+  <div class="tocfoot">Questions? Ask your building manager, or <a href="mailto:info@zebralocksmith.com">info@zebralocksmith.com</a> · <a href="tel:+17182801200">(718) 280-1200</a><div class="xlink">Building managers: see the <a href="https://gpocxverashvili-alt.github.io/akuvox-pm-guide/">Property Manager Portal Guide</a>.</div></div></nav>
+ <div class="scrim"></div>
+ <main>
+  <div class="printcover"><div class="co">Zebra Lock &amp; Security</div><h1>Akuvox SmartPlus Resident Guide</h1><p>Step-by-step instructions with pictures. Questions: your building manager, or info@zebralocksmith.com · (718) 280-1200</p>
+   <ol class="printtoc"><li>Activate your account &amp; first login</li><li>Answer a door call &amp; open the door</li><li>Open the door from the app (no call needed)</li><li>Temporary key (QR code or PIN) for a guest</li><li>Use a PIN, key fob or your face at the door</li><li>Apple Wallet pass (iPhone &amp; Apple Watch)</li><li>Add family members</li><li>Call history, door logs, notifications &amp; Do Not Disturb</li><li>Forgot password or switching phones</li><li>Troubleshooting: the app doesn&#x27;t ring</li><li>Who to contact</li></ol></div>
+  <section class="task home" id="home" data-id="home">
+ <div class="hero">
+  <h2>Welcome! 👋</h2>
+  <p>This guide shows, step by step, how to use the <b>Akuvox SmartPlus app</b> and your building's <b>door panel</b>: answer door calls, open the door, give guests a key, and more. Every step has a picture with the button you need <span class="mark">highlighted</span>, and each task has a short video.</p>
+  <ol class="how"><li>Pick a task on the left (or from the list below).</li><li>Follow the numbered highlight on each picture.</li><li class="jsonly">Use <b>Next</b> / <b>Previous</b>. Tap a picture to enlarge it.</li><li class="nojsonly">Scroll down to read every step, or tap a task below to jump straight to it.</li></ol>
+  <p class="note">The pictures are <b>illustrations</b> with sample names (Jane Smith, Sample Community). Your app may look a little different depending on its version, your phone and what your building has turned on. Steps marked <span class="uv" style="margin:0">…</span> could not be fully confirmed in Akuvox's documentation.</p>
+ </div>
+ <div class="tiles"><a class="tile" href="#activate" data-task="activate"><span class="ico">📧</span><span>Activate your account &amp; first login</span></a><a class="tile" href="#answer-call" data-task="answer-call"><span class="ico">📞</span><span>Answer a door call &amp; open the door</span></a><a class="tile" href="#open-door" data-task="open-door"><span class="ico">🔓</span><span>Open the door from the app (no call needed)</span></a><a class="tile" href="#guest-keys" data-task="guest-keys"><span class="ico">🎟️</span><span>Temporary key (QR code or PIN) for a guest</span></a><a class="tile" href="#door-credentials" data-task="door-credentials"><span class="ico">🔢</span><span>Use a PIN, key fob or your face at the door</span></a><a class="tile" href="#apple-wallet" data-task="apple-wallet"><span class="ico">🍏</span><span>Apple Wallet pass (iPhone &amp; Apple Watch)</span></a><a class="tile" href="#family" data-task="family"><span class="ico">👨‍👩‍👧</span><span>Add family members</span></a><a class="tile" href="#history" data-task="history"><span class="ico">🔔</span><span>Call history, door logs, notifications &amp; Do Not Disturb</span></a><a class="tile" href="#password-phone" data-task="password-phone"><span class="ico">🔑</span><span>Forgot password or switching phones</span></a><a class="tile" href="#troubleshooting" data-task="troubleshooting"><span class="ico">🛠️</span><span>Troubleshooting: the app doesn&#x27;t ring</span></a><a class="tile" href="#help" data-task="help"><span class="ico">💬</span><span>Who to contact</span></a></div>
+</section>
+  <section class="task" id="activate" data-id="activate">
+ <header class="taskhead"><div class="taskico">📧</div><div><div class="kicker">Task 1</div><h2>Activate your account &amp; first login</h2><p class="intro">Your building manager or installer creates your account. Akuvox then emails you a <b>Welcome to SmartPlus</b> message with your username, password and a login QR code.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-activate"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 24s</b><small>Short walkthrough of all 7 steps, using illustrated demo screens</small></span><span class="vdur">24s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/activate.jpg" width="1280" height="720"><source src="videos/activate.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/activate.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 7</div><h3><span class="bubble">1</span>Find the Welcome email</h3><p>Look for the SmartPlus Welcome email from Akuvox. Not there? Check your <b>Spam</b> or <b>Junk</b> folder. Still missing? Ask your building manager to resend it.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Find the Welcome email - illustration" src="img/email.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:6.692%;top:27.047%;width:86.615%;height:10.027%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 7</div><h3><span class="bubble">2</span>Install the SmartPlus app</h3><p>Download <b>Akuvox SmartPlus</b> from the App Store (iPhone) or Google Play (Android), then open it.</p><span class="uv">Screen is an illustration; the app store listing name was not checked.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Install the SmartPlus app - illustration" src="img/login.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:22.249%;width:92.769%;height:6.924%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 7</div><h3><span class="bubble">3</span>Agree to the terms</h3><p>The first time, read and accept the <b>Terms &amp; Policies</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Agree to the terms - illustration" src="img/login.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:4.641%;top:60.874%;width:90.718%;height:3.844%"><span class="num top left">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 7</div><h3><span class="bubble">4</span>Fastest: scan the QR code</h3><p>Tap the <b>scan icon</b> in the top-left corner and point the camera at the QR code in your Welcome email.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Fastest: scan the QR code - illustration" src="img/login.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:5.424%;width:7.641%;height:4.081%"><span class="num bottom left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 7</div><h3><span class="bubble">5</span>Or type your username and password</h3><p>Make sure the role says <b>Enduser</b>. Type the username and password from the email, then tap <b>Login</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Or type your username and password - illustration" src="img/login.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:47.604%;width:92.769%;height:6.806%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="5">
+  <figcaption><div class="captext"><div class="stepno">Step 6 of 7</div><h3><span class="bubble">6</span>Set your door PIN (optional)</h3><p>Community residents are asked to set a private door PIN after the first login. Set it now or tap to do it later.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Set your door PIN (optional) - illustration" src="img/setpin.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:-1.000%;top:21.123%;width:102.000%;height:2.896%"><span class="num top left">6</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="6">
+  <figcaption><div class="captext"><div class="stepno">Step 7 of 7</div><h3><span class="bubble">7</span>You&#x27;re in</h3><p>The home screen shows your building and the doors you can use. If you see "Account unavailable", your account isn't activated yet. Contact your building manager.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="You&#x27;re in - illustration" src="img/home.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.103%;top:27.344%;width:93.795%;height:18.062%"><span class="num top left">7</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button><button class="dot" data-go="5" aria-label="Step 6">6</button><button class="dot" data-go="6" aria-label="Step 7">7</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/smartplus-user-app-login" rel="noopener" target="_blank">smartplus-user-app-login</a> · <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a> · <a href="https://knowledge.akuvox.com/docs/resend-welcome-emails-for-user-smartplus-account-registration" rel="noopener" target="_blank">resend-welcome-emails-for-user-smartplus-account-registration</a></p>
+</section>
+  <section class="task" id="answer-call" data-id="answer-call">
+ <header class="taskhead"><div class="taskico">📞</div><div><div class="kicker">Task 2</div><h2>Answer a door call &amp; open the door</h2><p class="intro">When a visitor presses your apartment at the door panel, your phone rings with live video.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-answer-call"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 16s</b><small>Short walkthrough of all 5 steps, using illustrated demo screens</small></span><span class="vdur">16s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/answer-call.jpg" width="1280" height="720"><source src="videos/answer-call.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/answer-call.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 5</div><h3><span class="bubble">1</span>See who is there</h3><p>When the call comes in, you can see a live preview of the visitor before you answer.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="See who is there - illustration" src="img/incoming.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:-1.000%;top:12.652%;width:102.000%;height:47.209%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 5</div><h3><span class="bubble">2</span>Open without answering</h3><p>Tap <b>Unlock</b> on the incoming call screen to open the door right away.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Open without answering - illustration" src="img/incoming.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:10.282%;top:61.941%;width:18.923%;height:11.545%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 5</div><h3><span class="bubble">3</span>Or answer to talk</h3><p>Tap <b>Answer</b> to talk to the visitor.</p><span class="uv">The Answer and Decline buttons on this screen are a generic illustration.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Or answer to talk - illustration" src="img/incoming.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:70.795%;top:61.941%;width:18.923%;height:11.545%"><span class="num top right">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 5</div><h3><span class="bubble">4</span>Open the door during the call</h3><p>Tap <b>Unlock</b>. The door opens for the visitor.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Open the door during the call - illustration" src="img/incall.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:39.769%;top:61.467%;width:20.462%;height:12.256%"><span class="num top left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 5</div><h3><span class="bubble">5</span>Other buttons</h3><p><b>Mute</b> turns off your microphone. <b>Turn On Camera</b> lets the visitor see you (video calls). <b>Hang Up</b> ends the call.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Other buttons - illustration" src="img/incall.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:8.952%;top:74.382%;width:18.923%;height:11.545%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a></p>
+</section>
+  <section class="task" id="open-door" data-id="open-door">
+ <header class="taskhead"><div class="taskico">🔓</div><div><div class="kicker">Task 3</div><h2>Open the door from the app (no call needed)</h2><p class="intro">You can open a door from your phone any time, for example to let in a friend or a delivery.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-open-door"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 16s</b><small>Short walkthrough of all 5 steps, using illustrated demo screens</small></span><span class="vdur">16s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/open-door.jpg" width="1280" height="720"><source src="videos/open-door.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/open-door.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 5</div><h3><span class="bubble">1</span>Tap Unlock</h3><p>On the home screen, find the door and tap <b>Unlock</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Tap Unlock - illustration" src="img/home.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:14.212%;top:33.386%;width:15.846%;height:10.123%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 5</div><h3><span class="bubble">2</span>Pick the door, if asked</h3><p>If one panel controls more than one door, choose which door to open.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Pick the door, if asked - illustration" src="img/home_multi.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:7.718%;top:35.045%;width:84.564%;height:25.171%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 5</div><h3><span class="bubble">3</span>Check first with the camera</h3><p>Tap <b>Monitor</b> to watch the live camera for about 30 seconds.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Check first with the camera - illustration" src="img/home.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:69.938%;top:33.386%;width:15.846%;height:10.123%"><span class="num top right">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 5</div><h3><span class="bubble">4</span>Open from the live view</h3><p>While watching, tap <b>Unlock</b>. You can also tap <b>Capture</b> to save a snapshot or <b>Call</b> to talk.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Open from the live view - illustration" src="img/monitor.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:74.577%;top:61.941%;width:18.923%;height:11.545%"><span class="num top right">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 5</div><h3><span class="bubble">5</span>Door opened</h3><p>The app confirms the door opened. Don't see an Unlock button? Your building may have turned it off. Ask your building manager.</p><span class="uv">The confirmation message wording is not shown in Akuvox docs.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Door opened - illustration" src="img/unlocked.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:14.385%;top:49.263%;width:71.231%;height:6.924%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a></p>
+</section>
+  <section class="task" id="guest-keys" data-id="guest-keys">
+ <header class="taskhead"><div class="taskico">🎟️</div><div><div class="kicker">Task 4</div><h2>Temporary key (QR code or PIN) for a guest</h2><p class="intro">A temp key lets a guest, cleaner or dog walker open the door for a set time. It can be a QR code or an 8-digit PIN, and it works as soon as you create it.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-guest-keys"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 30s</b><small>Short walkthrough of all 10 steps, using illustrated demo screens</small></span><span class="vdur">30s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/guest-keys.jpg" width="1280" height="720"><source src="videos/guest-keys.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/guest-keys.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 10</div><h3><span class="bubble">1</span>Open Temp Keys</h3><p>Tap <b>Temp Key</b> on the home screen, or go to <b>Me &gt; Authorization &gt; Temp Keys</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Open Temp Keys - illustration" src="img/home.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:74.713%;top:9.927%;width:21.159%;height:9.175%"><span class="num top right">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 10</div><h3><span class="bubble">2</span>Start a new key</h3><p>Tap <b>+ Temp Key</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Start a new key - illustration" src="img/tk_list.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:12.178%;width:92.769%;height:7.754%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 10</div><h3><span class="bubble">3</span>Name and ID</h3><p>Type your guest's name and an ID number.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Name and ID - illustration" src="img/tk_new.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:11.704%;width:94.821%;height:7.161%"><span class="num top left">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 10</div><h3><span class="bubble">4</span>How often</h3><p>Choose <b>Repeat Mode</b>: Never (one period), Daily or Weekly.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="How often - illustration" src="img/tk_new.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:24.026%;width:94.821%;height:7.161%"><span class="num top left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 10</div><h3><span class="bubble">5</span>How many uses</h3><p>With <b>Never</b>, set <b>Each Door Counts</b>. The total uses = that number × the number of doors you pick, shared across those doors.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="How many uses - illustration" src="img/tk_new.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:30.187%;width:94.821%;height:7.161%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="5">
+  <figcaption><div class="captext"><div class="stepno">Step 6 of 10</div><h3><span class="bubble">6</span>Doors and time</h3><p>Pick the door(s) and the time window when the key works.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Doors and time - illustration" src="img/tk_new.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:42.509%;width:94.821%;height:7.161%"><span class="num top left">6</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="6">
+  <figcaption><div class="captext"><div class="stepno">Step 7 of 10</div><h3><span class="bubble">7</span>Save it</h3><p>Tap <b>Submit</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Save it - illustration" src="img/tk_new.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:50.803%;width:92.769%;height:6.806%"><span class="num top left">7</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="7">
+  <figcaption><div class="captext"><div class="stepno">Step 8 of 10</div><h3><span class="bubble">8</span>Share it</h3><p>Open the key and tap <b>Share Key</b> to send it by text, email or another app.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Share it - illustration" src="img/tk_info.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:57.320%;width:92.769%;height:7.754%"><span class="num top left">8</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="8">
+  <figcaption><div class="captext"><div class="stepno">Step 9 of 10</div><h3><span class="bubble">9</span>Quick key for a delivery</h3><p>Tap <b>Delivery Temp Key</b> (called <b>+ Quick Create Temp Key</b> in some app versions). A one-time PIN is created that opens the public doors you can open. Copy the instructions and send them to the courier.</p><span class="uv">The button label differs between Akuvox articles.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Quick key for a delivery - illustration" src="img/tk_list.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:21.064%;width:92.769%;height:7.043%"><span class="num top left">9</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="9">
+  <figcaption><div class="captext"><div class="stepno">Step 10 of 10</div><h3><span class="bubble">10</span>How the guest uses it</h3><p>At the door panel, the guest taps <b>Temp Key</b> and holds the QR code up to the camera, or taps <b>PIN</b> and types the code.</p><span class="uv">Door panel screens differ by model. QR keys only work on panels with a camera that reads QR codes.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="How the guest uses it - illustration" src="img/panel_home.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:50.282%;top:26.514%;width:25.077%;height:9.649%"><span class="num top left">10</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button><button class="dot" data-go="5" aria-label="Step 6">6</button><button class="dot" data-go="6" aria-label="Step 7">7</button><button class="dot" data-go="7" aria-label="Step 8">8</button><button class="dot" data-go="8" aria-label="Step 9">9</button><button class="dot" data-go="9" aria-label="Step 10">10</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/issue-temp-keys-to-visitors-and-couriers" rel="noopener" target="_blank">issue-temp-keys-to-visitors-and-couriers</a> · <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a></p>
+</section>
+  <section class="task" id="door-credentials" data-id="door-credentials">
+ <header class="taskhead"><div class="taskico">🔢</div><div><div class="kicker">Task 5</div><h2>Use a PIN, key fob or your face at the door</h2><p class="intro">Besides the app, you can open the door with a PIN code, a key fob (card) or face recognition, whichever your building has turned on.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-door-credentials"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 24s</b><small>Short walkthrough of all 7 steps, using illustrated demo screens</small></span><span class="vdur">24s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/door-credentials.jpg" width="1280" height="720"><source src="videos/door-credentials.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/door-credentials.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 7</div><h3><span class="bubble">1</span>Find your access options</h3><p>Go to <b>Me &gt; Authorization</b>. The options you see depend on your building.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Find your access options - illustration" src="img/auth.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:17.746%;width:94.821%;height:7.280%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 7</div><h3><span class="bubble">2</span>Set or change your PIN</h3><p>Tap <b>Door Release PIN</b>, type a new PIN and save.</p><span class="uv">Save button label not confirmed.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Set or change your PIN - illustration" src="img/pin.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:-1.000%;top:18.783%;width:102.000%;height:2.896%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 7</div><h3><span class="bubble">3</span>Use the PIN at the door</h3><p>At the panel, tap <b>PIN</b> and type your code. Some buildings ask for your apartment number first. Ask your building manager how yours works.</p><span class="uv">How the PIN is entered depends on the panel model and building setup.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Use the PIN at the door - illustration" src="img/panel_pin.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:21.051%;top:23.434%;width:57.897%;height:4.318%"><span class="num top left">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 7</div><h3><span class="bubble">4</span>Key fob</h3><p>Hold your fob flat against the card reader for a second. Fobs are normally given out by your building manager. You can see yours in <b>Me &gt; Authorization &gt; RF Card</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Key fob - illustration" src="img/panel_home.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:31.051%;top:60.400%;width:37.897%;height:17.588%"><span class="num top left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 7</div><h3><span class="bubble">5</span>Set up your face</h3><p>Go to <b>Me &gt; Authorization &gt; Face Recognition</b>. Tap <b>Get Started</b> and follow the steps, or choose a clear front-facing photo.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Set up your face - illustration" src="img/face.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:50.744%;width:92.769%;height:6.806%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="5">
+  <figcaption><div class="captext"><div class="stepno">Step 6 of 7</div><h3><span class="bubble">6</span>Use your face at the door</h3><p>Stand in front of the panel and look at the camera. The door opens when your face is recognized.</p><span class="uv">Only on panels with face recognition; panel screen is generic.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Use your face at the door - illustration" src="img/panel_face.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:21.051%;top:18.694%;width:57.897%;height:40.100%"><span class="num top left">6</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="6">
+  <figcaption><div class="captext"><div class="stepno">Step 7 of 7</div><h3><span class="bubble">7</span>Android phones: NFC &amp; Bluetooth</h3><p>On supported panels, Android phones can open the door with <b>NFC Unlock</b>, and phones can use <b>Bluetooth Unlock</b> (Shake, Hands-free or Tap as Card). Turn these on in Authorization. NFC does not work on iPhones.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Android phones: NFC &amp; Bluetooth - illustration" src="img/auth.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:51.159%;width:94.821%;height:7.991%"><span class="num top left">7</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button><button class="dot" data-go="5" aria-label="Step 6">6</button><button class="dot" data-go="6" aria-label="Step 7">7</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a></p>
+</section>
+  <section class="task" id="apple-wallet" data-id="apple-wallet">
+ <header class="taskhead"><div class="taskico">🍏</div><div><div class="kicker">Task 6</div><h2>Apple Wallet pass (iPhone &amp; Apple Watch)</h2><p class="intro">Use your iPhone or Apple Watch like a key card. You need <b>iOS 17 or later</b> (watchOS 8 or later on the watch) and an up-to-date SmartPlus app (at least 7.50.3; Akuvox's newest resident article lists 7.52.4). It is a paid feature that your building manager or installer turns on for each resident.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-apple-wallet"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 19s</b><small>Short walkthrough of all 6 steps, using illustrated demo screens</small></span><span class="vdur">19s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/apple-wallet.jpg" width="1280" height="720"><source src="videos/apple-wallet.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/apple-wallet.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 6</div><h3><span class="bubble">1</span>Update the app</h3><p>Make sure SmartPlus is up to date: <b>Me &gt; About &gt; Check for Updates</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Update the app - illustration" src="img/about.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:23.908%;width:92.769%;height:6.806%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 6</div><h3><span class="bubble">2</span>Open Apple Wallet Pass</h3><p>Go to <b>Me &gt; Authorization &gt; Apple Wallet Pass</b> (or <b>Discover &gt; Apple Wallet Pass</b>).</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Open Apple Wallet Pass - illustration" src="img/auth.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:37.889%;width:94.821%;height:7.280%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 6</div><h3><span class="bubble">3</span>Not active yet? Request it</h3><p>If your building allows requests, tap <b>Request Activation</b>. Your installer or manager approves it and pays for the pass. If there is no request button, ask your building manager.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Not active yet? Request it - illustration" src="img/wallet_req.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:45.945%;width:92.769%;height:6.806%"><span class="num top left">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 6</div><h3><span class="bubble">4</span>Add it to Wallet</h3><p>Once activated, tap <b>Add to Apple Wallet</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Add it to Wallet - illustration" src="img/wallet_add.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:45.945%;width:92.769%;height:7.754%"><span class="num top left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 6</div><h3><span class="bubble">5</span>Confirm</h3><p>Tap <b>Add</b>. The pass now appears in your Apple Wallet.</p><span class="uv">This sheet is a generic illustration, not Apple&#x27;s exact screen.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Confirm - illustration" src="img/wallet_sheet.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:83.980%;top:93.576%;width:9.841%;height:3.370%"><span class="num top right">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="5">
+  <figcaption><div class="captext"><div class="stepno">Step 6 of 6</div><h3><span class="bubble">6</span>Tap to open</h3><p>Hold your iPhone or Apple Watch near the panel's card reader. Express Mode is on by default, so you don't need to unlock the phone.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Tap to open - illustration" src="img/wallet_tap.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:48.584%;top:61.571%;width:35.140%;height:23.067%"><span class="num top left">6</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button><button class="dot" data-go="5" aria-label="Step 6">6</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/unlock-with-apple-wallet" rel="noopener" target="_blank">unlock-with-apple-wallet</a> · <a href="https://knowledge.akuvox.com/docs/enable-apple-wallet-access-for-residents-in-community-projects" rel="noopener" target="_blank">enable-apple-wallet-access-for-residents-in-community-projects</a></p>
+</section>
+  <section class="task" id="family" data-id="family">
+ <header class="taskhead"><div class="taskico">👨‍👩‍👧</div><div><div class="kicker">Task 7</div><h2>Add family members</h2><p class="intro">The main (master) account of an apartment can give each family member their own app login. Akuvox says three family accounts are free; extra accounts need activation and payment, and your building's plan may differ.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-family"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 16s</b><small>Short walkthrough of all 5 steps, using illustrated demo screens</small></span><span class="vdur">16s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/family.jpg" width="1280" height="720"><source src="videos/family.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/family.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 5</div><h3><span class="bubble">1</span>Open Family Members</h3><p>Go to <b>Me &gt; Family Members</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Open Family Members - illustration" src="img/me.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:23.789%;width:94.821%;height:7.280%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 5</div><h3><span class="bubble">2</span>Add a person</h3><p>Tap <b>+ New Family Member</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Add a person - illustration" src="img/family.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:26.277%;width:92.769%;height:7.754%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 5</div><h3><span class="bubble">3</span>Enter their details</h3><p>Type their name and email. A mobile number is optional. Add a remark (like "Daughter") if you want.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Enter their details - illustration" src="img/family_new.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:17.865%;width:94.821%;height:7.161%"><span class="num top left">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 5</div><h3><span class="bubble">4</span>Save</h3><p>Tap <b>Submit</b>. If you entered their email, their login details go to them. Otherwise they go to your email.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Save - illustration" src="img/family_new.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:38.481%;width:92.769%;height:6.806%"><span class="num top left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 5</div><h3><span class="bubble">5</span>Change or remove</h3><p>Tap a family member in the list, then use the edit or delete icon in the top-right corner.</p><span class="uv">Delete and edit icons are not drawn on this illustration.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Change or remove - illustration" src="img/family.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:26.277%;width:92.769%;height:7.754%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a></p>
+</section>
+  <section class="task" id="history" data-id="history">
+ <header class="taskhead"><div class="taskico">🔔</div><div><div class="kicker">Task 8</div><h2>Call history, door logs, notifications &amp; Do Not Disturb</h2><p class="intro">See who called and when a door was opened, and choose how and when the app alerts you.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-history"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 20s</b><small>Short walkthrough of all 6 steps, using illustrated demo screens</small></span><span class="vdur">20s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/history.jpg" width="1280" height="720"><source src="videos/history.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/history.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 6</div><h3><span class="bubble">1</span>See your history</h3><p>Tap <b>Activities</b> at the bottom. Choose <b>Door Logs</b>, <b>Call History</b> or <b>Capture</b> (your snapshots).</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="See your history - illustration" src="img/activities.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.103%;top:11.111%;width:93.795%;height:5.502%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 6</div><h3><span class="bubble">2</span>Read the list</h3><p>Each line shows the door, the method (app, PIN, temp key, call) and the time.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Read the list - illustration" src="img/activities.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:-1.000%;top:17.036%;width:102.000%;height:32.754%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 6</div><h3><span class="bubble">3</span>Messages</h3><p>Tap the bell at the top of the home screen for messages from your building, temp-key-used alerts and more. A red dot means new messages.</p><span class="uv">The message icon in the real app may look different.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Messages - illustration" src="img/home.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:79.000%;top:5.543%;width:16.872%;height:3.607%"><span class="num top right">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 6</div><h3><span class="bubble">4</span>Do Not Disturb</h3><p>Go to <b>Me &gt; Settings &gt; Notification Settings</b> and turn on <b>Do Not Disturb</b>. Set a time schedule if you like. Calls are still saved, and alarms still come through.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Do Not Disturb - illustration" src="img/notif.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:11.704%;width:94.821%;height:7.872%"><span class="num top left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 6</div><h3><span class="bubble">5</span>How calls appear (iPhone)</h3><p><b>Me &gt; Settings &gt; Call Settings &gt; Display Incoming Calls</b>: choose <b>Full Screen</b> so door calls look like a normal phone call.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="How calls appear (iPhone) - illustration" src="img/callset.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:11.704%;width:94.821%;height:7.161%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="5">
+  <figcaption><div class="captext"><div class="stepno">Step 6 of 6</div><h3><span class="bubble">6</span>Ringtone</h3><p>In <b>Call Settings &gt; Incoming Call Sound</b>, choose Follow System, Sound On or Mute.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Ringtone - illustration" src="img/callset.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:17.865%;width:94.821%;height:7.161%"><span class="num top left">6</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button><button class="dot" data-go="5" aria-label="Step 6">6</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a></p>
+</section>
+  <section class="task" id="password-phone" data-id="password-phone">
+ <header class="taskhead"><div class="taskico">🔑</div><div><div class="kicker">Task 9</div><h2>Forgot password or switching phones</h2><p class="intro">Reset your password yourself from the login screen. When you get a new phone, just install the app and sign in again.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-password-phone"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 20s</b><small>Short walkthrough of all 6 steps, using illustrated demo screens</small></span><span class="vdur">20s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/password-phone.jpg" width="1280" height="720"><source src="videos/password-phone.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/password-phone.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 6</div><h3><span class="bubble">1</span>Forgot your password</h3><p>On the login screen, tap <b>Forgot Password</b>.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Forgot your password - illustration" src="img/login.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:4.641%;top:43.576%;width:90.718%;height:2.896%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 6</div><h3><span class="bubble">2</span>Reset by email or text</h3><p>Enter your account email to get a reset link. Or tap <b>Try to reset via SMS</b>, enter your mobile number, tap <b>Obtain Code</b> and follow the steps.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Reset by email or text - illustration" src="img/forgot.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:19.227%;width:92.769%;height:6.924%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 6</div><h3><span class="bubble">3</span>Change your password</h3><p>Signed in? Go to <b>Me &gt; [your name] &gt; Password</b>. You'll need your old password.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Change your password - illustration" src="img/profile.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:30.543%;width:94.821%;height:7.161%"><span class="num top left">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 6</div><h3><span class="bubble">4</span>New phone</h3><p>Install SmartPlus on the new phone and sign in with the same username and password (or scan your Welcome email QR code).</p><span class="uv">Akuvox docs do not say whether signing in on a new phone signs out the old one.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="New phone - illustration" src="img/login.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:47.604%;width:92.769%;height:6.806%"><span class="num top left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 6</div><h3><span class="bubble">5</span>Old phone</h3><p>On the old phone, go to <b>Me &gt; Log Out</b> before you give it away or reset it. Your favorites list is not carried over.</p><span class="uv">Logging out of the old phone first is our recommendation, not an Akuvox requirement.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Old phone - illustration" src="img/me.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:56.491%;width:94.821%;height:7.161%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="5">
+  <figcaption><div class="captext"><div class="stepno">Step 6 of 6</div><h3><span class="bubble">6</span>Still locked out?</h3><p>Your building manager can resend your Welcome email or reset your password.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Still locked out? - illustration" src="img/contact.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:5.667%;top:25.633%;width:88.667%;height:13.796%"><span class="num top left">6</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button><button class="dot" data-go="5" aria-label="Step 6">6</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a> · <a href="https://knowledge.akuvox.com/docs/smartplus-user-app-login" rel="noopener" target="_blank">smartplus-user-app-login</a></p>
+</section>
+  <section class="task" id="troubleshooting" data-id="troubleshooting">
+ <header class="taskhead"><div class="taskico">🛠️</div><div><div class="kicker">Task 10</div><h2>Troubleshooting: the app doesn&#x27;t ring</h2><p class="intro">Most missed door calls come from phone settings. Check these in order.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-troubleshooting"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 21s</b><small>Short walkthrough of all 6 steps, using illustrated demo screens</small></span><span class="vdur">21s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/troubleshooting.jpg" width="1280" height="720"><source src="videos/troubleshooting.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/troubleshooting.mp4">Download it</a>.</video></div></details>
+ 
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 6</div><h3><span class="bubble">1</span>iPhone: allow notifications</h3><p>Open the iPhone <b>Settings &gt; SmartPlus &gt; Notifications</b> and turn on <b>Allow Notifications</b>. Also turn on Banners, Sounds and Badges.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="iPhone: allow notifications - illustration" src="img/ios_notif.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:15.140%;width:94.821%;height:7.872%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 6</div><h3><span class="bubble">2</span>Android: allow all permissions</h3><p>In SmartPlus go to <b>Me &gt; Settings &gt; Notification Settings &gt; Permission Settings</b> and turn on every permission until the red dot disappears.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Android: allow all permissions - illustration" src="img/notif.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:32.216%;width:94.821%;height:7.161%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="2">
+  <figcaption><div class="captext"><div class="stepno">Step 3 of 6</div><h3><span class="bubble">3</span>Android: battery and pop-ups</h3><p>Allow SmartPlus to <b>display over other apps</b>, send notifications and <b>ignore battery optimization</b>. This uses a little more battery.</p><span class="uv">Exact item names vary by phone brand.</span></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Android: battery and pop-ups - illustration" src="img/perm.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:15.206%;width:94.821%;height:35.834%"><span class="num top left">3</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="3">
+  <figcaption><div class="captext"><div class="stepno">Step 4 of 6</div><h3><span class="bubble">4</span>Do Not Disturb is off</h3><p>Check that Do Not Disturb is off in SmartPlus (and on your phone).</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Do Not Disturb is off - illustration" src="img/notif.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:11.704%;width:94.821%;height:7.872%"><span class="num top left">4</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="4">
+  <figcaption><div class="captext"><div class="stepno">Step 5 of 6</div><h3><span class="bubble">5</span>Update the app</h3><p>Go to <b>Me &gt; About &gt; Check for Updates</b>. Also check your Wi-Fi or mobile data.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Update the app - illustration" src="img/about.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:3.615%;top:23.908%;width:92.769%;height:6.806%"><span class="num top left">5</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="5">
+  <figcaption><div class="captext"><div class="stepno">Step 6 of 6</div><h3><span class="bubble">6</span>Send logs if support asks</h3><p><b>Me &gt; Settings &gt; Advanced Settings &gt; Export Log</b>, then tap Upload. Only do this when support asks.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Send logs if support asks - illustration" src="img/export.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:2.590%;top:24.974%;width:94.821%;height:7.161%"><span class="num top left">6</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button><button class="dot" data-go="2" aria-label="Step 3">3</button><button class="dot" data-go="3" aria-label="Step 4">4</button><button class="dot" data-go="4" aria-label="Step 5">5</button><button class="dot" data-go="5" aria-label="Step 6">6</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div><p class="srcs">Based on Akuvox documentation: <a href="https://knowledge.akuvox.com/docs/how-to-receive-smartplus-incoming-call-notification" rel="noopener" target="_blank">how-to-receive-smartplus-incoming-call-notification</a> · <a href="https://knowledge.akuvox.com/docs/how-to-enable-smartplus-notification-on-iphone" rel="noopener" target="_blank">how-to-enable-smartplus-notification-on-iphone</a> · <a href="https://knowledge.akuvox.com/docs/akuvox-smartplus-app-user-guide" rel="noopener" target="_blank">akuvox-smartplus-app-user-guide</a> · <a href="https://knowledge.akuvox.com/docs/smartplus-login-failure" rel="noopener" target="_blank">smartplus-login-failure</a></p>
+</section>
+  <section class="task" id="help" data-id="help">
+ <header class="taskhead"><div class="taskico">💬</div><div><div class="kicker">Task 11</div><h2>Who to contact</h2><p class="intro">Start with your building manager. If they can't fix it, contact Zebra Lock &amp; Security.</p><a class="backtop" href="#home">&#8593; All tasks</a></div></header>
+ <details class="vdemo" id="video-help"><summary><span class="vplay" aria-hidden="true"></span><span class="vtxt"><b>Watch Video Demo · 9s</b><small>Short walkthrough of all 2 steps, using illustrated demo screens</small></span><span class="vdur">9s</span><span class="vchev" aria-hidden="true">▼</span></summary><div class="vbody"><video controls playsinline preload="none" poster="videos/posters/help.jpg" width="1280" height="720"><source src="videos/help.mp4" type="video/mp4">Your browser can't play this video. <a href="videos/help.mp4">Download it</a>.</video></div></details>
+ <div class="helpgrid">
+ <div class="card contact"><h3>Zebra Lock &amp; Security</h3><p>Email <a href="mailto:info@zebralocksmith.com?subject=SmartPlus%20app%20help">info@zebralocksmith.com</a></p><p>Call <a href="tel:+17182801200">(718) 280-1200</a></p>
+  <p>Please include:</p><ul><li>Your building address and apartment</li><li>iPhone or Android, and the app version (Me &gt; About)</li><li>What you tried and what happened</li><li>A screenshot, if you can</li></ul></div>
+ <div class="card"><h3>Ask your building manager about</h3><ul><li>A missing Welcome email or a locked account</li><li>Adding family members</li><li>New or lost key fobs</li><li>Apple Wallet and other paid features</li><li>Moving in or out</li></ul></div>
+ <div class="card"><h3>Quick fixes</h3><ul><li><b>App not ringing?</b> See <a href="#troubleshooting">Troubleshooting</a>.</li><li><b>"Account unavailable"?</b> Your account isn't active yet. Ask your building manager.</li><li><b>No Unlock button?</b> Your building controls which doors you can open.</li><li><b>Fob or PIN not working?</b> Your manager can check the door log.</li></ul></div>
+</div>
+ <div class="viewer">
+  <div class="steps"><figure class="step" data-step="0">
+  <figcaption><div class="captext"><div class="stepno">Step 1 of 2</div><h3><span class="bubble">1</span>Building manager first</h3><p>Your building manager handles accounts, family members, key fobs, PINs and paid features such as Apple Wallet.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Building manager first - illustration" src="img/contact.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:5.667%;top:25.633%;width:88.667%;height:13.796%"><span class="num top left">1</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure><figure class="step" data-step="1">
+  <figcaption><div class="captext"><div class="stepno">Step 2 of 2</div><h3><span class="bubble">2</span>Then Zebra Lock &amp; Security</h3><p>Email <b>info@zebralocksmith.com</b> or call <b>(718) 280-1200</b>. Tell us your building address, apartment, phone type (iPhone or Android) and what happened.</p></div></figcaption>
+  <div class="shot" tabindex="0" role="button" aria-label="Zoom picture">
+    <img alt="Then Zebra Lock &amp; Security - illustration" src="img/contact.png" width="780" height="1688" loading="lazy">
+    <div class="hl" style="left:5.667%;top:40.088%;width:88.667%;height:14.507%"><span class="num top left">2</span></div>
+    <span class="zoomhint">🔍 Tap to enlarge</span>
+  </div>
+</figure></div>
+  <div class="controls">
+   <button class="prev" aria-label="Previous step">&#8592; Previous</button>
+   <div class="dots"><button class="dot" data-go="0" aria-label="Step 1">1</button><button class="dot" data-go="1" aria-label="Step 2">2</button></div>
+   <button class="next" aria-label="Next step">Next &#8594;</button>
+  </div>
+ </div>
+</section>
+  <footer class="foot">© Zebra Lock &amp; Security · Akuvox SmartPlus resident guide · Pictures are illustrations with sample data · Questions: <a href="mailto:info@zebralocksmith.com">info@zebralocksmith.com</a> · (718) 280-1200</footer>
+ </main>
+</div>
+<div class="lightbox" hidden><button class="lbclose" aria-label="Close">✕</button><div class="lbinner"></div></div>
+<script>/* Progressive enhancement: the page is fully readable without JS (class "nojs").
+   Only when everything below initialises does <html> get class "js" (stepper mode). */
+(function(){
+  var root=document.documentElement;
+  function $$(sel,ctx){return [].slice.call((ctx||document).querySelectorAll(sel));}
+  function each(a,f){for(var i=0;i<a.length;i++)f(a[i],i);}
+  function on(el,ev,f){if(el&&el.addEventListener)el.addEventListener(ev,f,false);}
+  var W=1280,H=714;
+  function imgFor(c){var st=c.closest?c.closest('.step'):null;var im=st&&st.querySelector('.shot img');return im?im.getAttribute('src'):'';}
+  function fit(c,fw,fh){
+    try{
+      var b=c.getAttribute('data-box').split(',').map(Number), cw=fw||c.clientWidth||280, ch=fh||c.clientHeight||110;
+      var pad=24, sc=Math.min(cw/(b[2]+pad*2), ch/(b[3]+pad*2), 2.2); sc=Math.max(sc,0.3);
+      var cx=b[0]+b[2]/2, cy=b[1]+b[3]/2;
+      if(!c.style.backgroundImage) c.style.backgroundImage='url("'+imgFor(c)+'")';
+      c.style.backgroundSize=(W*sc)+'px '+(H*sc)+'px';
+      c.style.backgroundPosition=(cw/2-cx*sc)+'px '+(ch/2-cy*sc)+'px';
+      var k=c.querySelector('.cbox'); if(!k){k=document.createElement('i');k.className='cbox';c.appendChild(k);}
+      k.style.left=(cw/2-b[2]*sc/2-3)+'px'; k.style.top=(ch/2-b[3]*sc/2-3)+'px'; k.style.width=(b[2]*sc+6)+'px'; k.style.height=(b[3]*sc+6)+'px';
+    }catch(e){}
+  }
+  function scrollTop(){
+    try{var old=root.style.scrollBehavior;root.style.scrollBehavior='auto';window.scrollTo(0,0);document.body.scrollTop=0;root.scrollTop=0;root.style.scrollBehavior=old;}catch(e){}
+  }
+  try{
+    var tasks=$$('.task');
+    if(!tasks.length) return;
+    var links=$$('.toc a[data-task]');
+    var byId={}; each(tasks,function(t){byId[t.getAttribute('data-id')]=t;});
+    function nextTask(sec){var i=tasks.indexOf(sec);var n=tasks[i+1];return n?n.getAttribute('data-id'):null;}
+    function setupViewer(sec){
+      var steps=$$('.step',sec); if(!steps.length) return;
+      var dots=$$('.dot',sec), prev=sec.querySelector('.prev'), next=sec.querySelector('.next'), cur=0;
+      function show(i){
+        cur=Math.max(0,Math.min(steps.length-1,i));
+        each(steps,function(s,k){s.classList.toggle('active',k===cur);});
+        each(dots,function(d,k){d.classList.toggle('active',k===cur);d.classList.toggle('done',k<cur);});
+        if(prev) prev.disabled=cur===0;
+        var cu=steps[cur].querySelector('.closeup'); if(cu) fit(cu);
+        var nt=nextTask(sec);
+        if(next){next.textContent=cur<steps.length-1?'Next \u2192':(nt?'Next task \u2192':'Done \u2713'); next.disabled=(cur===steps.length-1&&!nt);}
+      }
+      on(prev,'click',function(e){e.preventDefault();show(cur-1);});
+      on(next,'click',function(e){e.preventDefault(); if(cur<steps.length-1) show(cur+1); else {var nt=nextTask(sec); if(nt) go(nt);} });
+      each(dots,function(d){on(d,'click',function(e){e.preventDefault();show(+d.getAttribute('data-go'));});});
+      sec._show=show; sec._cur=function(){return cur;};
+      show(0);
+    }
+    each(tasks,setupViewer);
+    var current=null;
+    function route(h){
+      var hp=(h||'').replace(/^#/,'').split('/'); var id=hp[0]||'home';
+      if(!byId[id]) id='home';
+      var st=Math.max(0,(parseInt(hp[1],10)||1)-1);
+      each(tasks,function(t){var onn=t.getAttribute('data-id')===id; t.classList.toggle('active',onn); if(onn&&t._show) t._show(st);});
+      each(links,function(a){a.classList.toggle('active',a.getAttribute('data-task')===id);});
+      document.body.classList.remove('navopen');
+      current=id; scrollTop();
+    }
+    // Navigate without depending on hashchange (blocked in some in-app viewers).
+    function go(h){
+      h=String(h).replace(/^#/,'');
+      try{ if(window.history&&history.pushState) history.pushState(null,'','#'+h); }catch(e){}
+      route(h);
+    }
+    on(document,'click',function(e){
+      var a=e.target&&e.target.closest?e.target.closest('a[href^="#"]'):null;
+      if(!a) return;
+      var h=a.getAttribute('href').slice(1); var id=h.split('/')[0];
+      if(byId[id]||id===''){ e.preventDefault(); go(h||'home'); }
+    });
+    on(window,'popstate',function(){route(location.hash);});
+    on(window,'hashchange',function(){route(location.hash);});
+    on(document,'keydown',function(e){
+      if(lb&&!lb.hidden){if(e.key==='Escape')closeLb();return;}
+      var sec=document.querySelector('.task.active'); if(!sec||!sec._show) return;
+      if(e.key==='ArrowRight'){var n=sec.querySelector('.next');if(n)n.click();} else if(e.key==='ArrowLeft'){sec._show(sec._cur()-1);}
+    });
+    var mb=document.querySelector('.menubtn');
+    on(mb,'click',function(e){e.preventDefault();document.body.classList.toggle('navopen');});
+    var scrim=document.querySelector('.scrim');
+    on(scrim,'click',function(){document.body.classList.remove('navopen');});
+    var lb=document.querySelector('.lightbox'), inner=lb?lb.querySelector('.lbinner'):null;
+    function closeLb(){if(lb){lb.hidden=true;inner.innerHTML='';}}
+    each($$('.shot'),function(s){
+      function open(){if(!lb)return;inner.innerHTML='';var im=s.querySelector('img').cloneNode();inner.appendChild(im);var hl=s.querySelector('.hl');if(hl)inner.appendChild(hl.cloneNode(true));lb.hidden=false;}
+      on(s,'click',open);
+      on(s,'keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+    });
+    on(lb,'click',closeLb);
+    function fitPrint(){each($$('.closeup'),function(c){fit(c,280,110);});}
+    function fitVisible(){each($$('.step.active .closeup'),function(c){fit(c);});}
+    on(window,'beforeprint',fitPrint); on(window,'afterprint',fitVisible); on(window,'resize',fitVisible);
+    fitPrint();
+    // All good: switch to stepper mode.
+    root.classList.remove('nojs'); root.classList.add('js');
+    var start='home'; try{start=location.hash||'home';}catch(e){}
+    route(start);
+    fitVisible();
+  }catch(err){
+    // Anything failed: stay in the readable no-JS layout.
+    root.classList.remove('js'); root.classList.add('nojs');
+    try{console.error(err);}catch(e){}
+  }
+})();
+</script>
+<script>
+(function(){try{
+var ds=document.querySelectorAll('details.vdemo');
+function pauseOthers(){for(var i=0;i<ds.length;i++){var sec=ds[i].closest('.task');var v=ds[i].querySelector('video');if(!v)continue;if(!ds[i].open||(sec&&document.documentElement.classList.contains('js')&&!sec.classList.contains('active'))){try{v.pause();}catch(e){}}}}
+for(var i=0;i<ds.length;i++){(function(det){var v=det.querySelector('video');
+ det.addEventListener('toggle',function(){if(det.open){try{var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}else{try{v.pause();}catch(e){}}});
+ v.addEventListener('keydown',function(e){e.stopPropagation();});
+})(ds[i]);}
+document.addEventListener('click',function(){setTimeout(pauseOthers,50);});
+window.addEventListener('popstate',function(){setTimeout(pauseOthers,50);});
+window.addEventListener('hashchange',function(){setTimeout(pauseOthers,50);});
+document.addEventListener('keydown',function(){setTimeout(pauseOthers,50);});
+}catch(e){}})();
+</script>
+<script>
+(function(){try{
+var inp=document.getElementById('q'); if(!inp) return;
+var toc=document.querySelector('.toc');
+var lis=[].slice.call(document.querySelectorAll('.toc ol li')), tiles=[].slice.call(document.querySelectorAll('.tile'));
+function txt(id){var s=document.getElementById(id);return s?(s.textContent||'').toLowerCase():'';}
+var cache={};
+inp.addEventListener('input',function(){var q=inp.value.trim().toLowerCase(),hits=0;
+ lis.forEach(function(li){var a=li.querySelector('a'),id=a.getAttribute('data-task');if(!(id in cache))cache[id]=txt(id);var m=!q||cache[id].indexOf(q)>=0;li.classList.toggle('nomatch',!m);if(m)hits++;});
+ tiles.forEach(function(t){var id=t.getAttribute('data-task');t.classList.toggle('nomatch',!!q&&cache[id].indexOf(q)<0);});
+ toc.classList.toggle('empty',hits===0);});
+inp.addEventListener('keydown',function(e){e.stopPropagation(); if(e.key==='Enter'){var f=document.querySelector('.toc ol li:not(.nomatch) a'); if(f) f.click();}});
+}catch(e){}})();
+</script>
+</body></html>
